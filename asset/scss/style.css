@@ -1,0 +1,122 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+html {
+  overflow-x: hidden;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 75%;
+  margin: 0 auto;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: transparent;
+  z-index: 999;
+}
+header .header {
+  height: 80px;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .header .logo h1 {
+  margin-left: 10px;
+  font-size: 40px;
+  font-weight: 800;
+  color: white;
+  text-transform: uppercase;
+}
+header .header .logo h1.black {
+  color: black;
+}
+header .header nav ul {
+  display: flex;
+  gap: 20px;
+}
+header .header nav ul li a {
+  text-transform: uppercase;
+  color: white;
+  font-weight: 700;
+  font-size: 12px;
+  display: inline-block;
+  padding: 10px 12px;
+}
+header .header nav ul li a.black {
+  color: black;
+}
+
+main #bakery {
+  background: url("../image/slide2.jpg") no-repeat center center/cover;
+  height: 100vh;
+  text-align: center;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main #bakery .bakery-content {
+  transform: translate(-50%, -50%);
+  position: absolute;
+  top: 40%;
+  left: 50%;
+}
+main #bakery .bakery-content img {
+  width: 550px;
+  height: 120px;
+}
+main #bakery .bakery-content p {
+  margin-top: 70px;
+  font-size: 25px;
+  color: white;
+}
+main #bakery .bcont-left {
+  width: 46px;
+  position: absolute;
+  top: 53%;
+  left: 37%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+main #bakery .bcont-right {
+  width: 46px;
+  position: absolute;
+  top: 53%;
+  right: 37%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+main #bakery #more {
+  display: inline-block;
+  position: absolute;
+  bottom: 30%;
+  left: 50%;
+  transform: translate(-50%, -30%);
+  font-size: 14px;
+  color: white;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border: 1px solid white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 700;
+}/*# sourceMappingURL=style.css.map */

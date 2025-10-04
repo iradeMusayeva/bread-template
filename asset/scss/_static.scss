@@ -1,0 +1,45 @@
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: transparent;
+    z-index: 999;
+    .header {
+        height: 80px;
+        padding: 10px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .logo {
+            h1 {
+                margin-left: 10px;
+                font-size: 40px;
+                font-weight: 800;
+                color: white;
+                text-transform: uppercase;
+                &.black {
+                    color: black;
+                }
+            }
+        }
+        nav {
+            ul {
+                display: flex;
+                gap: 20px;
+                li {
+                    a {
+                        text-transform: uppercase;
+                        color: white;
+                        font-weight: 700;
+                        font-size: 12px;
+                        display: inline-block;
+                        padding: 10px 12px;
+                        &.black {
+                            color: black;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

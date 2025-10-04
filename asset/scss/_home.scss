@@ -1,0 +1,62 @@
+main {
+    #bakery {
+        background: url("../image/slide2.jpg") no-repeat center center/cover;
+        height: 100vh;
+        text-align: center;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .bakery-content {
+            transform: translate(-50%, -50%);
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            img {
+                width: 550px;
+                height: 120px;
+            }
+            p {
+                margin-top: 70px;
+                font-size: 25px;
+                color: white;
+            }
+        }
+        .bcont-left {
+            width: 46px;
+            position: absolute;
+            top: 53%;
+            left: 37%;
+            transform: translateY(-50%);
+            font-size: 40px;
+            color: white;
+            cursor: pointer;
+        }
+        .bcont-right {
+            width: 46px;
+            position: absolute;
+            top: 53%;
+            right: 37%;
+            transform: translateY(-50%);
+            font-size: 40px;
+            color: white;
+            cursor: pointer;
+        }
+        #more {
+            display: inline-block;
+            position: absolute;
+            bottom: 30%;
+            left: 50%;
+            transform: translate(-50%, -30%);
+            font-size: 14px;
+            color: white;
+            text-transform: uppercase;
+            padding: 5px 10px;
+            border: 1px solid white;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 10px;
+            font-weight: 700;
+        }
+    }
+}
